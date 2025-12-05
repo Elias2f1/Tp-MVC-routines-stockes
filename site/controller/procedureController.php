@@ -22,6 +22,11 @@ switch ($action) {
         $controller->listerAnimauxDisponibles() ;
         break;
 
+    case 'addEspece':
+        $controller = new EspeceController();
+        $controller->ajouter();
+        break;
+
     default:
         echo "Action non reconnue.";
 }

@@ -17,5 +17,16 @@ class EspeceDAO {
 
         return $liste;
     }
+
+    public static function ajouter($libelleEspece) {
+        $pdo = Connexion::getConnexion();
+        try {
+            $stmt = $pdo->prepare("CALL AjouterEspece(:libelle)");
+            $stmt->execute([':libelle' => $libelleEspece]);
+            return true;
+        } catch (PDOException $e) {
+            return false;
+        }
+    }
 }
 ?>

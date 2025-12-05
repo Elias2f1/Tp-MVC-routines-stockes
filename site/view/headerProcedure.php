@@ -16,7 +16,9 @@
                 <li class="nav-item">
                     <a class="nav-link" href="index.php?chx1=procedure&chx2=animParEspece">Lister les animaux par espèce</a>
                 </li>
-                <!-- Tu pourras ajouter ici d’autres liens plus tard -->
+                <li class="nav-item">
+                    <a class="nav-link" href="index.php?chx1=procedure&chx2=addEspece">Ajouter une espèce</a>
+                </li>
             </ul>
         </div>
    

@@ -48,8 +48,12 @@ Pour être executables, les scripts bash executés dans le codespace (start.sh, 
 Cela affichera les permissions actuelles des fichiers. Les scripts doivent avoir l'autorisation d'exécution (x) pour être exécutables.
 
 2. Ajouter les droits d'exécution
-Si les scripts n'ont pas les bonnes permissions, utilisez la commande chmod pour leur ajouter les droits d'exécution :
-```chmod +x ./start.sh ./stop.sh ./database/scripts/*.sh```
+Si les scripts n'ont pas les bonnes permissions, utilisez la commande `chmod` pour leur ajouter les droits d'exécution :
+```bash
+chmod +x ./start.sh ./stop.sh ./database/script/*.sh
+# Si vous obtenez toujours "Permission denied" (montage en `noexec`), lancez le script via l'interpréteur :
+# bash ./start.sh
+```
 
 
 ### Utilisation avec GitHub Codespaces
