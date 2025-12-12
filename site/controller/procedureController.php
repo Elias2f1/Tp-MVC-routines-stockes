@@ -1,7 +1,6 @@
 <?php
 require_once 'controller/animalController.class.php';
 require_once 'controller/especeController.class.php';
-include 'view/header.php'; 
 
 $action = $_GET['chx2'] ?? 'accueilProcedure';
 
