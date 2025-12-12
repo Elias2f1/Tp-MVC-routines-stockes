@@ -19,6 +19,9 @@
                 <li class="nav-item">
                     <a class="nav-link" href="index.php?chx1=procedure&chx2=addEspece">Ajouter une espèce</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="index.php?chx1=procedure&chx2=majPaiement">Mettre à jour statut paiement</a>
+                </li>
             </ul>
         </div>
    

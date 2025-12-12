@@ -26,6 +26,11 @@ switch ($action) {
         $controller->ajouter();
         break;
 
+    case 'majPaiement':
+        $controller = new AnimalController();
+        $controller->majStatutPaiement();
+        break;
+
     default:
         echo "Action non reconnue.";
 }

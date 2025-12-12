@@ -61,7 +61,22 @@ class AnimalDAO {
             die("Erreur lors de la récupération des animaux par espèce : " . $e->getMessage());
         }
         return $animaux;
-}
+    }
+
+    public static function majStatutPaiement($idClient, $idAnimal, $paye) {
+        $pdo = Connexion::getConnexion();
+        try {
+            $sql = "CALL MajStatutPaiement(:idClient, :idAnimal, :paye)";
+            $stmt = $pdo->prepare($sql);
+            $stmt->bindParam(':idClient', $idClient, PDO::PARAM_INT);
+            $stmt->bindParam(':idAnimal', $idAnimal, PDO::PARAM_INT);
+            $stmt->bindParam(':paye', $paye, PDO::PARAM_INT);
+            $stmt->execute();
+            return true;
+        } catch (PDOException $e) {
+            return false;
+        }
+    }
 }
 
    
